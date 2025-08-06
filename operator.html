@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //1. modulus operator
+      var x = 13 % 5;
+      alert(x); // = 3
+
+      var y = (x %= 2); // x %= 2 <=> x = x % 2 <=> x = 3 % 2 = 1
+      alert(y);
+
+      //2. string concatnate
+      var firtname = "Tèo";
+      var lastname = "Nguyễn Văn";
+      var fullname = firtname + " " + lastname;
+      alert(fullname);
+
+      var firstnumber = 5;
+      var secondnuber = "5";
+      var thirdnumber = firstnumber + secondnuber;
+      alert(thirdnumber);
+
+      //3. compasision operator
+      var a = 5;
+      var b = "5";
+      var c = a == b;
+      alert(c); //true
+
+      var d = a === b;
+      alert(d); //false
+
+      //4. logicle operator
+      var x = 3;
+      var y = 5;
+      var z = 7;
+      var result1 = x > y && y < z; // false && true -> false
+      alert(result1);
+      var result2 = x > y || y < z; // false && true -> true
+      alert(result2);
+      var result3 = !result2; //false
+      alert(result3);
+
+      //5. typeof operator
+      var x = typeof 5;
+      var y = typeof "5";
+      var z = typeof true; //boolean
+      alert(x);
+      alert(y);
+      alert(z);
+    </script>
+  </body>
+</html>
